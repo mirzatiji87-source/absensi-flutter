@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031570591882",
+    "project_id": "absensi-flutter-934d1",
+    "storage_bucket": "absensi-flutter-934d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031570591882:android:aaf5c92b5c78fb5ac91d73",
+        "android_client_info": {
+          "package_name": "com.example.absensi_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEShLRyw85mPEkXwiMpFAbw3dlRiJB5As"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
